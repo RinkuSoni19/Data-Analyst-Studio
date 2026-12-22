@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+    <linearGradient id="lineG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bg)" stroke="#c7d2fe" stroke-width="6"/>
+  <line x1="42" y1="186" x2="214" y2="186" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+  <line x1="42" y1="142" x2="214" y2="142" stroke="#e2e8f0" stroke-width="2.5"/>
+  <line x1="42" y1="98" x2="214" y2="98" stroke="#e2e8f0" stroke-width="2.5"/>
+  <rect x="52" y="132" width="28" height="54" rx="8" fill="url(#bar1)"/>
+  <rect x="94" y="102" width="28" height="84" rx="8" fill="url(#bar1)"/>
+  <rect x="136" y="114" width="28" height="72" rx="8" fill="url(#bar2)"/>
+  <rect x="178" y="68" width="28" height="118" rx="8" fill="url(#bar2)"/>
+  <polyline points="66,118 108,86 150,96 192,50" fill="none" stroke="url(#lineG)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="66" cy="118" r="7" fill="#ffffff" stroke="#0d9488" stroke-width="4"/>
+  <circle cx="108" cy="86" r="7" fill="#ffffff" stroke="#0d9488" stroke-width="4"/>
+  <circle cx="150" cy="96" r="7" fill="#ffffff" stroke="#4f46e5" stroke-width="4"/>
+  <circle cx="192" cy="50" r="8" fill="#ffffff" stroke="#4f46e5" stroke-width="4"/>
+  <rect x="64" y="198" width="128" height="28" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+  <text x="128" y="217" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="800" fill="#4338ca" text-anchor="middle">DATA ANALYST</text>
+</svg>

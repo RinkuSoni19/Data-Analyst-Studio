@@ -1,0 +1,47 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Generated reports, notebooks, datasets & checkpoints (private user data)
+reports/
+.ipynb_checkpoints/
+*.csv
+*.pdf
+
+# Logs
+*.log
+app_launch.log
+
+# Secrets & local environment config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+*secret*
+*token*
+
+# Local OS shortcuts & metadata
+*.lnk
+*.desktop
+*.app/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors & temp files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
